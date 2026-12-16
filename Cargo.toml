@@ -1,0 +1,13 @@
+[package]
+name = "tabulate"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "MIT"
+authors = ["Bindles"]
+description = "Plain-text and HTML tables with headers, alignment and numeric detection shaped like tabulate."
+repository = "https://github.com/Bindles/tabulate"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/tabulate"
+readme = "README.md"
+keywords = ["rustports", "rust", "python"]
+categories = ["development-tools"]
